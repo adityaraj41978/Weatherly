@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly - Weather Dashboard</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="stylew.css">
+
+    <!-- Connect JavaScript -->
+    <script src="scriptw.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h1 class="logo">Weatherly</h1>
+        <p>Your daily weather companion</p>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="autocomplete">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Search for a city..."
+                    autocomplete="off"
+                >
+
+                <div id="suggestions" class="suggestions"></div>
+            </div>
+            <button id="search-btn">Search</button>
+        </section>
+
+        <!-- Current Weather -->
+        <section class="weather-card">
+
+            
+            <div id="weather-animation" class="weather-animation"></div>
+            <h2 id="city-name">Kolkata</h2>
+            <div class="temperature">
+                <span id="temperature">28</span>
+            </div>
+
+            <p id="weather-condition">Loading...</p>
+            <div id="weather-icon"></div>
+
+        </section>
+
+        <!-- Weather Details -->
+        <section class="weather-details">
+
+            <div class="detail-card">
+                <h3>Humidity</h3>
+                <p id="humidity">65%</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Wind Speed</h3>
+                <p id="wind-speed">12 km/h</p>
+            </div>
+
+        </section>
+        <section>
+            <div class="forecast-section">
+                <h2>10-Day Forecast</h2>
+                <div id="forecast-container"></div>
+            </div>
+                <div id="forecast-container"></div>
+        </section>
+
+        
+
+    </main>
+
+</body>
+</html>
+<!-- Weatherly website -->
